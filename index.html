@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>niklik.eu | Study but fun</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH MODAL -->
+<div id="authBox" class="modal">
+  <form id="authForm">
+    <h2 id="authTitle">Login</h2>
+    <input id="username" type="text" placeholder="Username" required>
+    <input id="password" type="password" placeholder="Password" required>
+    <button type="submit">Enter 🚀</button>
+    <p id="switchAuth">No account? <span>Sign up</span></p>
+  </form>
+</div>
+
+<!-- NAV -->
+<nav>
+  <h1>niklik.eu</h1>
+  <div class="nav-right">
+    <span id="points">⭐ 0</span>
+    <button onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <h2>Study. Level up. Repeat. 🔥</h2>
+  <p>We turned studying into a dopamine machine.</p>
+</header>
+
+<!-- STUDY TIMER -->
+<section class="card">
+  <h3>⏱️ Study Timer</h3>
+  <div id="time">25:00</div>
+  <div class="btns">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section class="card">
+  <h3>👤 Your Profile</h3>
+  <p>Username: <b id="profileName"></b></p>
+  <p>Points: <b id="profilePoints"></b></p>
+  <p>🔥 Study Streak: <b id="profileStreak">0</b> days</p>
+  <div id="badges"></div>
+</section>
+
+<!-- BADGE SHOP -->
+<section class="card">
+  <h3>🏆 Badge Shop</h3>
+  <div class="shop">
+    <button onclick="buyBadge('🔥 Focus Beast', 50)">🔥 Focus Beast – 50⭐</button>
+    <button onclick="buyBadge('📚 Bookworm', 100)">📚 Bookworm – 100⭐</button>
+    <button onclick="buyBadge('👑 Study King', 250)">👑 Study King – 250⭐</button>
+  </div>
+</section>
+
+<footer>
+  <p>niklik.eu — studying but make it fun 😎</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
